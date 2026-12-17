@@ -14,7 +14,7 @@ lugar:
   mapa: "https://www.google.com/maps/search/?api=1&query=AssureSoft%2C%20Piso%2025%2C%20Green%20Tower%2C%20C.%20G%20Of.2505%2C%20Santa%20Cruz%20de%20la%20Sierra%2C%20Bolivia"
 speakers: []
 links:
-  - etiqueta: "Inscribirme en Meetup"
+  - etiqueta: "Ver en Meetup"
     url: "https://www.meetup.com/user-group-santa-cruz/events/317482046/"
     tipo: meetup
 ---
